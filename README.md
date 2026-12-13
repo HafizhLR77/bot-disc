@@ -1,1 +1,1 @@
-# bot-disc
+# ini cuma bot discord sederhana yang ngasih respon berupa meme yang didapat dari reddit. Kalau mau coba pakai, ganti tokennya dengan token bot milikmu sendiri yang bisa didapatkan di "https://discord.com/developers/applications/1581483340505153538/information".
